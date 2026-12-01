@@ -319,4 +319,3 @@ h1 span { color: var(--turquesa); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
-
