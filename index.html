@@ -1,57 +1,116 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atividade - Semana 12 a 16 de Outubro</title>
-    <style>
-        /* Estilização da página */
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            color: #333333;
-            padding: 40px;
-        }
-
-        /* Estilização do Título principal */
-        h1 {
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
-        }
-
-        /* Estilização do Primeiro Parágrafo (Cor azul, texto em negrito) */
-        .paragrafo-um {
-            color: #1a5276;
-            font-weight: bold;
-            font-size: 1.1em;
-            line-height: 1.6;
-            margin-bottom: 20px;
-        }
-
-        /* Estilização do Segundo Parágrafo (Cor verde-escuro, texto em itálico) */
-        .paragrafo-dois {
-            color: #1e8449;
-            font-style: italic;
-            font-size: 1.1em;
-            line-height: 1.6;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uma introdução à evolução da inteligência artificial, seus usos no cotidiano, benefícios e desafios." />
+  <meta name="theme-color" content="#10283f">
+  <title>A Evolução da Inteligência Artificial</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- Título da página -->
-    <h1>A Evolução da Inteligência Artificial</h1>
+  <header class="topo">
+    <div class="barra-navegacao">
+      <a class="marca" href="#inicio" aria-label="Página inicial">
+        <span class="marca-simbolo" aria-hidden="true">IA</span>
+        <span>Tecnologia <span class="marca-separador">&</span> Sociedade</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#cotidiano">No cotidiano</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#desafios">Desafios</a>
+      </nav>
+    </div>
 
-    <!-- Primeiro parágrafo estilizado com a classe "paragrafo-um" -->
-    <p class="paragrafo-um">
-        A inteligência artificial transformou radicalmente a maneira como interagimos com a tecnologia no nosso dia a dia. Desde assistentes virtuais em nossos smartphones até algoritmos complexos que personalizam nossas redes sociais, essa inovação molda o futuro de forma acelerada e irreversível.
-    </p>
+    <section class="destaque" id="inicio" aria-labelledby="titulo-principal">
+      <p class="sobretitulo"><span class="ponto" aria-hidden="true"></span> Entenda a tecnologia que está mudando o mundo</p>
+      <h1 id="titulo-principal">A evolução da <span>Inteligência Artificial</span></h1>
+      <p class="resumo-destaque">Da pesquisa científica às tarefas do dia a dia, a inteligência artificial está transformando a maneira como vivemos, estudamos e trabalhamos.</p>
+      <a class="botao" href="#conteudo">Explorar o tema <span aria-hidden="true">↓</span></a>
+      <div class="decoracao decoracao-um" aria-hidden="true"></div>
+      <div class="decoracao decoracao-dois" aria-hidden="true"></div>
+    </section>
+  </header>
 
-    <!-- Segundo parágrafo estilizado com a classe "paragrafo-dois" -->
-    <p class="paragrafo-dois">
-        Embora traga inúmeros benefícios para a produtividade e a automação de tarefas cotidianas, o avanço da tecnologia também levanta debates cruciais sobre ética e privacidade. Encontrar o equilíbrio entre o desenvolvimento tecnológico e a segurança humana será o maior desafio das próximas décadas.
-    </p>
+  <main id="conteudo">
+    <section class="introducao bloco" aria-labelledby="titulo-introducao">
+      <div class="rotulo-secao">01 — Uma nova era</div>
+      <div class="introducao-texto">
+        <h2 id="titulo-introducao">O que é inteligência artificial?</h2>
+        <p>A inteligência artificial, ou IA, é uma área da tecnologia que desenvolve sistemas capazes de realizar tarefas que normalmente exigiriam habilidades humanas, como reconhecer padrões, compreender linguagem e ajudar a resolver problemas.</p>
+        <p>Com o avanço dos computadores e o acesso a grandes quantidades de dados, essas ferramentas passaram a fazer parte de muitos serviços que usamos. A IA pode facilitar atividades, mas seus resultados precisam ser usados com atenção e responsabilidade.</p>
+      </div>
+      <aside class="nota" aria-label="Ideia principal">
+        <span class="nota-icone" aria-hidden="true">01</span>
+        <p>A IA é uma ferramenta criada por pessoas. Seu impacto depende de como escolhemos desenvolvê-la e utilizá-la.</p>
+      </aside>
+    </section>
 
+    <section class="cotidiano bloco" id="cotidiano" aria-labelledby="titulo-cotidiano">
+      <div class="cabecalho-secao">
+        <div>
+          <div class="rotulo-secao">02 — Presente no dia a dia</div>
+          <h2 id="titulo-cotidiano">Onde encontramos a IA?</h2>
+        </div>
+        <p>Às vezes percebemos, outras vezes não. A inteligência artificial já está presente em várias atividades comuns.</p>
+      </div>
+      <div class="cartoes">
+        <article class="cartao">
+          <span class="numero-cartao">01</span>
+          <h3>Assistentes digitais</h3>
+          <p>Podem responder perguntas, reconhecer comandos de voz e ajudar a organizar tarefas.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero-cartao">02</span>
+          <h3>Recomendações</h3>
+          <p>Serviços de música, vídeo e compras sugerem conteúdos com base em padrões de uso.</p>
+        </article>
+        <article class="cartao">
+          <span class="numero-cartao">03</span>
+          <h3>Mapas e acessibilidade</h3>
+          <p>Aplicativos podem estimar trajetos, converter fala em texto e apoiar diferentes formas de comunicação.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="duas-colunas bloco" aria-label="Benefícios e desafios da inteligência artificial">
+      <article class="painel painel-beneficios" id="beneficios">
+        <div class="rotulo-secao">03 — Oportunidades</div>
+        <h2>Benefícios</h2>
+        <p>A IA pode agilizar tarefas repetitivas, apoiar a análise de informações e ampliar o acesso a ferramentas úteis. Quando bem aplicada, ajuda pessoas a economizar tempo e a encontrar novas soluções.</p>
+        <ul>
+          <li>Automatiza tarefas do cotidiano.</li>
+          <li>Ajuda a organizar e analisar informações.</li>
+          <li>Pode apoiar serviços de educação e saúde.</li>
+        </ul>
+      </article>
+      <article class="painel painel-desafios" id="desafios">
+        <div class="rotulo-secao">04 — Uso consciente</div>
+        <h2>Desafios</h2>
+        <p>Esses sistemas também podem cometer erros, reproduzir preconceitos presentes nos dados ou colocar a privacidade em risco. Por isso, uma resposta gerada por IA não deve ser aceita sem reflexão.</p>
+        <ul>
+          <li>Verificar informações importantes.</li>
+          <li>Proteger dados pessoais.</li>
+          <li>Manter a responsabilidade humana nas decisões.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="conclusao bloco" aria-labelledby="titulo-conclusao">
+      <div class="conclusao-marca" aria-hidden="true">IA<span>.</span></div>
+      <div>
+        <div class="rotulo-secao">Para concluir</div>
+        <h2 id="titulo-conclusao">O futuro também depende das nossas escolhas.</h2>
+        <p>A inteligência artificial oferece possibilidades importantes, mas seu desenvolvimento deve respeitar as pessoas. Aprender como ela funciona é um passo para usar a tecnologia de forma crítica, segura e responsável.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Trabalho escolar · Inteligência Artificial</p>
+    <a href="#inicio">Voltar ao início ↑</a>
+  </footer>
 </body>
 </html>
